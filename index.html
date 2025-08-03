@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1.0"
+    <title>Anua-Korean Skincare</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: rgb(232, 187, 120);
+            color: rgb(175, 157, 82);
+            padding: 20px;
+            margin: 0;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .cart {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background:local;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .product {
+            border: 1px solid;
+            border-radius: 10px;
+            padding:20px;
+            margin-bottom:20px;
+            background:white;
+            box-shadow:0 2px 5px rgba(0,0,0,0,1);
+        }
+        .product img {
+            width: 20%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 10px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        h2{
+            color: rgb(181, 138, 80);
+        }
+        button{ 
+            background-color:rgb(207, 165, 114);
+            color:white;
+            border:none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor:pointer;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .cart {
+                top: 10px;
+                right: 10px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cart">
+        cart: <span id="cart-count">0</span>
+    </div>
+    <header>
+        <h1>discover Anua</h1>
+        <p>the korean brand that naturally soothes your skin</p>
+    </header>
+    <div class="product">
+        <img src="https://cdn.shopify.com/s/files/1/0668/0022/2505/files/1_f5ab0973-a0e1-4d24-b626-e3f14f5a183f.jpg?v=1690750302&width=400&height=467&crop=center">
+        <h2>Anua Heartleaf 77% Pad</h2>
+        <h3>22.95 €</h3>
+        <p>Soin hydratant des pores pour peaux sensibles</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://anua.global/cdn/shop/files/anua-cleanser-150ml-heartleaf-quercetinol-pore-deep-cleansing-foam-45700483907862.jpg?v=1726314992&width=700">
+        <h2>Gentle Heartleaf Face cleanser</h2>
+        <h3>20.95 €</h3>
+        <p>Mousse nettoyante en profondeur pour les pores</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://anua.us/cdn/shop/files/anua-cleanser-8-hyaluronic-acid-hydrating-gentle-foaming-cleanser-46296952373526.jpg?v=1727343680&width=500">
+        <h2>Anua 8 Hyaluronic Acid Hydrating Gentle Foaming cleanser</h2>
+        <h3>14.90 €</h3>
+        <p>A gentle foaming cleanser designed to provide deep cleansing while hydrating the skin.</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://cdn11.bigcommerce.com/s-hwo2s3k4l6/images/stencil/2560w/products/407/1760/Anua_Heartleaf_70_Intense_Calming_Cream_50_mL_KBeauty_Australia__24795.1698261760.jpg?c=2">
+        <h2>Heartleaf 70% Intense Calming Cream</h2>
+        <h3>29.34 €</h3>
+        <p>Crème hydratante coréenne conçue pour apaiser la peau sensible et renforcer la barrière cutanée</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://skincarebd.com/wp-content/uploads/2024/09/ANS11-S.png">
+        <h2>Rice 7 Ceramide Hydrating Barrier Serum</h2>
+        <h3>21.87 €</h3>
+        <p>un sérum profondément nourrissant conçu pour hydrater, éclaircir et renforcer la barrière de la peau.</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://media.ulta.com/i/ulta/2634192?w=400&$ProductCardNeutralBGLight$&fmt=auto">
+        <h2>Rice Enzyme Brightening Cleansing Powder</h2>
+        <h3>21.51 €</h3>
+        <p>Poudre nettoyante polyvalente conçue pour purifier la peau tout en l'éclaircissant et en l'hydratant.</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://media.farmaciatei.ro/gallery/112978/lotiune-tonica-cu-70-extract-de-orez-rice-7-ceramide-250-ml-anua-1915.jpg">
+        <h2>Anua Rice 70 Glow Milky Toner</h2>
+        <h3>21.63 €</h3>
+        <p>éclaircir le teint terne et irrégulier, tout en équilibrant la production de sébum, favorisant un teint clair et éclatant.</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://d3e7ardzpaj3y4.cloudfront.net/image/catalog/product/1706013079_25445_66184542_8809640733550-500x500.png">
+        <h2>Peach 70% Niacinamide Serum</h2>
+        <h3>21.77 €</h3>
+        <p>revitaliser et  rajeunir votre peau, en lui donnant un aspect plus lumineux, plus lisse et plus éclatant.</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://seouloftokyo.co.za/wp-content/uploads/2023/11/Anua-77-heartleaf-soothing-toner-800x800.jpg">
+        <h2>Heartleaf soothing toner</h2>
+        <h3>17.45 €</h3>
+        <P>très hydratant,apaiser et protéger les peaux sensibles. Son pH légèrement acide aide également à réguler l'équilibre hydrolipidique de la peau.</P>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://koreanbutik.ru/image/cache/catalog/items5/53064v1-408x613.jpg">
+        <h2>Heartleaf Pore Control Cleansing oil</h2>
+        <h3>19.75 €</h3>
+        <p>Traitement efficace des points noirs en douceur, offre une finition rafraîchissante grâce à un processus d'émulsification qui dissout le sébum en mélangeant de l'eau et de l'huile et élimine les impuretés sans AUCUNE irritation cutanée.</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <div class="product">
+        <img src="https://coslovemetics.mk/wp-content/uploads/ANUA-RICE-70-GLOW-COLLAGEN-MASK.jpg">
+        <h2>Rice 70 Glow Collagen Mask 38g </h2>
+        <h3>5.95 €</h3>
+        <p>offre un éclat hydraté et une apparence de peau</p>
+        <button onclick="addtocart()">acheter</button>
+    </div>
+    <script>
+        let cartCount= 0;
+        function addtocart(){
+            cartCount++;
+            document.getElementById('cart-count').textContent=cartCount
+        }
+    </script>
+</body>
+</html>
